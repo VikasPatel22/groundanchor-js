@@ -1,6 +1,6 @@
 # groundanchor
 
-[![npm version](https://img.shields.io/npm/v/groundanchor.svg)](https://www.npmjs.com/package/groundanchor)
+[![Version](https://img.shields.io/badge/version-v0.1.0-3178C6.svg)](https://github.com/VikasPatel22/groundanchor-js)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
 
@@ -15,7 +15,12 @@ Deterministic, sub-millisecond factual grounding and hallucination verification 
 ## Installation
 
 ```bash
-npm install groundanchor
+# Install directly from GitHub (auto-compiles ESM + CJS)
+npm install github:VikasPatel22/groundanchor-js
+
+# Or clone to inspect, customize, and run tests
+git clone https://github.com/VikasPatel22/groundanchor-js.git
+cd groundanchor-js && npm install && npm test
 ```
 
 ---
